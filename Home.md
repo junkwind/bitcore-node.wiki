@@ -30,14 +30,12 @@ zmqpubhashblock=tcp://127.0.0.1:28332
 rpcallowip=127.0.0.1/24
 rpcuser=bitcoin
 rpcpassword=local321
-rpcport=8332
-port=9402
 debug=1
 gen=0
 ```
   
 # 使用ポート
-* dongrid -> 9402
+* dongrid -> 9533
 * insight -> 3001
   
 # 実行手順
